@@ -1,6 +1,6 @@
 [Integrated Garment Production Tracking System_Proposal.pdf](https://github.com/user-attachments/files/21210365/Integrated.Garment.Production.Tracking.System_Proposal.pdf)
 
-# Title: 
+# Title
 Integrated Garment Production Tracking System: RFID Attendance with Real-Time Dashboard Monitoring.
 
 # Introduction
